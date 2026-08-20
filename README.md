@@ -1,4 +1,22 @@
-# Riddhiman Syed
+<div align="center">
+
+# Riddhiman Syed &nbsp;·&nbsp; riddhiman-syed
+
+**AI & Machine Learning Engineer · Generative AI · Computer Vision · Speech AI**
+
+[![Email](https://img.shields.io/badge/riddhiman.syed%40live.in-555?style=flat-square&logo=gmail)](mailto:riddhiman.syed@live.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-riddhiman--syed-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/riddhiman-syed/)
+[![Location](https://img.shields.io/badge/📍-Chandigarh,_India-555?style=flat-square)](https://github.com/riddhiman-syed)
+[![GitHub](https://img.shields.io/badge/GitHub-riddhiman--syed-181717?style=flat-square&logo=github)](https://github.com/riddhiman-syed)
+
+[![Python](https://img.shields.io/badge/Python-Primary-3776AB?style=flat-square&labelColor=1F2937&logo=python)](https://www.python.org/)
+[![Generative AI](https://img.shields.io/badge/Generative_AI-LLMs_·_RAG-534AB7?style=flat-square&labelColor=3C3489)](https://huggingface.co/)
+[![Computer Vision](https://img.shields.io/badge/Computer_Vision-Deepfake_·_Video_AI-185FA5?style=flat-square&labelColor=042C53)](https://opencv.org/)
+[![Speech AI](https://img.shields.io/badge/Speech_AI-Whisper_·_NeMo-0F6E56?style=flat-square&labelColor=04342C)](https://developer.nvidia.com/nvidia-nemo)
+
+</div>
+
+# About Me
 
 ### AI & Machine Learning Engineer
 
@@ -204,7 +222,7 @@ I am especially interested in problems involving **model adaptation, evaluation,
 **Email:** riddhiman.syed@live.in  
 **Location:** Chandigarh, India
 
-[LinkedIn](https://www.linkedin.com/in/riddhiman-syed/) · [GitHub](https://github.com/riddhiman-syed)
+[LinkedIn](#) · [GitHub](#)
 
 ---
 
