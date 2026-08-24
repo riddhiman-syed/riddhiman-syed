@@ -222,7 +222,7 @@ I am especially interested in problems involving **model adaptation, evaluation,
 **Email:** riddhiman.syed@live.in  
 **Location:** Chandigarh, India
 
-[LinkedIn](#) · [GitHub](#)
+[LinkedIn](https://www.linkedin.com/in/riddhiman-syed/) · [GitHub](https://github.com/riddhiman-syed) · [ResearchGate](https://www.researchgate.net/scientific-contributions/Riddhiman-Syed-2270445738)
 
 ---
 
